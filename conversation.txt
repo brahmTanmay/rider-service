@@ -138,18 +138,3 @@ curl -s http://127.0.0.1:3001/fetch/demo-rider
 curl -s 'http://127.0.0.1:3001/estimate/demo-rider?driverId=demo-driver-01'
 
 If you stop the API later, run npm start in one terminal and npm run seed in another.
-
-USER
-can you please push the code within this repo -: "https://github.com/brahmTanmay/rider-service.git" ?
-
-ASSISTANT
-I'll check the local files, Git status, and remote branches first so I can push the service without overwriting existing work.
-
-ASSISTANT
-The GitHub repository is empty, the local folder has no Git history, and the integration test passed. I'll create the initial commit on main, leaving node_modules out.
-
-ASSISTANT
-Pushed the rider service to brahmTanmay/rider-service (https://github.com/brahmTanmay/rider-service) on main and verified that GitHub has commit e5157c2 (https://github.com/brahmTanmay/rider-service/commit/e5157c268481870aa43d93208943b45dbf6b4f10). The integration test passed, and the local working tree is clean.
-
-USER
-and can you create a seperate text file where you can add all of our conversation and push it to github as well ?
